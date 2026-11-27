@@ -12,10 +12,8 @@ Phoenix dependecies:
 
     Option (B) - INSTANT CLIENT
 
-      Following Oracle Instant Client binaries are provided in addons subfolder:
-       - ora19.zip [recommended]
-       - ora21.zip
-      Choose client version you want to use.
+      Oracle Instant Client binaries are provided in addons subfolder:
+       - ora21_x64.zip
       Create \ora subfolder in your local Phoenix folder (where phoenix.exe is).
       Download the archive and unpack it into the created \ora subfolder.
       Phoenix will automatically use Oracle client located in \ora subfolder, if there is one.
