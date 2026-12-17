@@ -22,9 +22,7 @@ Phoenix dependecies:
 
       Do not use Oracle Client v11 or older (neither full nor instant).
 
-Optional Tibco JMS support:
+Tibco JMS support:
 ---------------------------
-If you want to use JMS calls from Phoenix to Tibco EMS, 
-download tibco.zip archive from addons subfolder,
-and unpack it into your local Phoenix folder (where phoenix.exe is).
-Restart Phoenix if already running.
+Nothing to install - TIBCO.EMS.dll is downloaded by Phoenix Updater together with Phoenix.
+.NET Framework 4.7.2 or newer is required (part of current Windows versions).
